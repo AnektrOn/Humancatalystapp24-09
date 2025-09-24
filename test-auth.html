@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Supabase Auth</title>
+    <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <h1>Supabase Auth Test</h1>
+    <div id="status">Loading...</div>
+    <button onclick="testAuth()">Test Auth</button>
+    <button onclick="signIn()">Sign In</button>
+    <button onclick="signUp()">Sign Up</button>
+    <button onclick="signOut()">Sign Out</button>
+    <div id="result"></div>
+
+    <script>
+        const SUPABASE_URL = 'https://isxubfqqyfhycfdaceem.supabase.co';
+        const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlzeHViZnFxeWZoeWNmZGFjZWVtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTIzMTA2NTcsImV4cCI6MjA2Nzg4NjY1N30.1lzPvSe2eLwAZw82eDNXcRzUAGDlkW5-5Db9_fxtB-g';
+        
+        const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+        
+        async function testAuth() {
+            const { data: { user }, error } = await supabase.auth.getUser();
+            document.getElementById('status').innerHTML = `User: ${user ? user.email : 'Not authenticated'}`;
+            document.getElementById('result').innerHTML = `Error: ${error ? error.message : 'None'}`;
+        }
+        
+        async function signIn() {
+            const { data, error } = await supabase.auth.signInWithPassword({
+                email: 'test@example.com',
+                password: 'password123'
+            });
+            document.getElementById('result').innerHTML = `Sign In: ${error ? error.message : 'Success'}`;
+        }
+        
+        async function signUp() {
+            const { data, error } = await supabase.auth.signUp({
+                email: 'test@example.com',
+                password: 'password123',
+                options: {
+                    data: {
+                        first_name: 'Test',
+                        last_name: 'User'
+                    }
+                }
+            });
+            document.getElementById('result').innerHTML = `Sign Up: ${error ? error.message : 'Success'}`;
+        }
+        
+        async function signOut() {
+            const { error } = await supabase.auth.signOut();
+            document.getElementById('result').innerHTML = `Sign Out: ${error ? error.message : 'Success'}`;
+        }
+        
+        // Test on load
+        testAuth();
+    </script>
+</body>
+</html>

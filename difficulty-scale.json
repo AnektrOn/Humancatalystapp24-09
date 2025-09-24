@@ -1,0 +1,100 @@
+{
+  "difficulty_scale": {
+    "range": {
+      "min": 0,
+      "max": 10,
+      "description": "Integer values only, 0-10 scale"
+    },
+    "levels": [
+      {
+        "level": 0,
+        "name": "Blind",
+        "xp_reward": 50,
+        "description": "Starting level"
+      },
+      {
+        "level": 1,
+        "name": "Blurred",
+        "xp_reward": 145,
+        "description": "Basic understanding"
+      },
+      {
+        "level": 2,
+        "name": "Fuzzy",
+        "xp_reward": 240,
+        "description": "Emerging clarity"
+      },
+      {
+        "level": 3,
+        "name": "Glimpses",
+        "xp_reward": 335,
+        "description": "Brief insights"
+      },
+      {
+        "level": 4,
+        "name": "Focused",
+        "xp_reward": 430,
+        "description": "Clear direction"
+      },
+      {
+        "level": 5,
+        "name": "Clear",
+        "xp_reward": 525,
+        "description": "Solid understanding"
+      },
+      {
+        "level": 6,
+        "name": "Zoomed-in",
+        "xp_reward": 620,
+        "description": "Detailed view"
+      },
+      {
+        "level": 7,
+        "name": "3D",
+        "xp_reward": 715,
+        "description": "Multi-dimensional"
+      },
+      {
+        "level": 8,
+        "name": "Eagle-eyed",
+        "xp_reward": 810,
+        "description": "Sharp perception"
+      },
+      {
+        "level": 9,
+        "name": "Multi-layered",
+        "xp_reward": 905,
+        "description": "Complex understanding"
+      },
+      {
+        "level": 10,
+        "name": "X-Ray-Clarity",
+        "xp_reward": 1000,
+        "description": "Complete mastery"
+      }
+    ],
+    "subscription_access": {
+      "free": {
+        "max_difficulty": 0,
+        "description": "Can only access Blind level content"
+      },
+      "paid": {
+        "max_difficulty": 10,
+        "description": "Can access all difficulty levels"
+      },
+      "teacher": {
+        "max_difficulty": 10,
+        "description": "Can access all difficulty levels"
+      },
+      "admin": {
+        "max_difficulty": 10,
+        "description": "Can access all difficulty levels"
+      }
+    },
+    "xp_progression": {
+      "base_xp": 50,
+      "increment_per_level": 95,
+      "formula": "base_xp + (level * increment_per_level)"
+    }
+  }
+} 

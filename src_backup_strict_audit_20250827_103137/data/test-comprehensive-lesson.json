@@ -1,0 +1,115 @@
+{
+  "title": "Test: Comprehensive Lesson Architecture",
+  "overview": "This is a test lesson to demonstrate the new comprehensive lesson architecture with structured sections, learning objectives, and enhanced content organization.",
+  "learning_objectives": [
+    {
+      "id": "obj1",
+      "description": "Understand the new lesson structure",
+      "category": "knowledge"
+    },
+    {
+      "id": "obj2",
+      "description": "See how sections and subsections work",
+      "category": "analysis"
+    },
+    {
+      "id": "obj3",
+      "description": "Experience the enhanced UI/UX",
+      "category": "application"
+    }
+  ],
+  "duration_minutes": 20,
+  "xp_reward": 100,
+  "difficulty_level": "beginner",
+  "prerequisites": [
+    "Basic computer skills",
+    "Interest in learning"
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "title": "Introduction to the New Structure",
+      "content": "This lesson demonstrates the new comprehensive lesson architecture that supports rich, detailed content with proper organization.",
+      "subsections": [
+        {
+          "id": "features",
+          "title": "Key Features",
+          "content": "The new structure includes learning objectives, sections with subsections, examples, and key takeaways.",
+          "examples": [
+            {
+              "title": "Structured Content",
+              "description": "Content is organized into clear sections and subsections for better learning flow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "benefits",
+      "title": "Benefits of the New Architecture",
+      "content": "This architecture provides better organization, clearer learning paths, and enhanced user experience.",
+      "subsections": [
+        {
+          "id": "organization",
+          "title": "Better Organization",
+          "content": "Content is logically organized with clear hierarchy and progression.",
+          "examples": [
+            {
+              "title": "Clear Hierarchy",
+              "description": "Sections, subsections, and examples create a clear learning hierarchy."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "key_takeaways": [
+    {
+      "id": "kt1",
+      "title": "Structured Learning",
+      "description": "The new architecture provides structured, organized learning experiences",
+      "importance": "high"
+    },
+    {
+      "id": "kt2",
+      "title": "Enhanced UX",
+      "description": "Better user experience with clear navigation and content organization",
+      "importance": "medium"
+    }
+  ],
+  "quiz": {
+    "title": "Test Quiz: New Architecture",
+    "description": "Test your understanding of the new lesson architecture",
+    "questions": [
+      {
+        "question": "What is the main benefit of the new lesson architecture?",
+        "options": [
+          "Faster loading times",
+          "Better content organization",
+          "More colors",
+          "Smaller file sizes"
+        ],
+        "correct_answer": 1,
+        "explanation": "The new architecture provides better content organization with structured sections and clear learning objectives.",
+        "difficulty": "easy",
+        "category": "architecture"
+      },
+      {
+        "question": "How many types of learning objectives are supported?",
+        "options": [
+          "2 types",
+          "3 types", 
+          "4 types",
+          "5 types"
+        ],
+        "correct_answer": 2,
+        "explanation": "The system supports 4 types: knowledge, analysis, application, and evaluation.",
+        "difficulty": "medium",
+        "category": "objectives"
+      }
+    ],
+    "passing_score": 70,
+    "xp_reward": 25,
+    "time_limit_minutes": 10
+  }
+} 

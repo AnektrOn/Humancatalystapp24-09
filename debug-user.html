@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debug User Session</title>
+    <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <h1>Debug User Session</h1>
+    <div id="output"></div>
+
+    <script>
+        const SUPABASE_URL = 'https://isxubfqqyfhycfdaceem.supabase.co';
+        const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlzeHViZnFxeWZoeWNmZGFjZWVtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTIzMTA2NTcsImV4cCI6MjA2Nzg4NjY1N30.1lzPvSe2eLwAZw82eDNXcRzUAGDlkW5-5Db9_fxtB-g';
+        
+        const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+        
+        async function debugUser() {
+            const output = document.getElementById('output');
+            
+            // Check current user
+            const { data: { user }, error: userError } = await supabase.auth.getUser();
+            output.innerHTML += `<h2>Current User:</h2>`;
+            output.innerHTML += `<pre>${JSON.stringify(user, null, 2)}</pre>`;
+            output.innerHTML += `<p>Error: ${userError ? userError.message : 'None'}</p>`;
+            
+            // Check session
+            const { data: { session }, error: sessionError } = await supabase.auth.getSession();
+            output.innerHTML += `<h2>Current Session:</h2>`;
+            output.innerHTML += `<pre>${JSON.stringify(session, null, 2)}</pre>`;
+            output.innerHTML += `<p>Error: ${sessionError ? sessionError.message : 'None'}</p>`;
+            
+            // Check localStorage
+            output.innerHTML += `<h2>LocalStorage:</h2>`;
+            for (let i = 0; i < localStorage.length; i++) {
+                const key = localStorage.key(i);
+                if (key.includes('supabase')) {
+                    output.innerHTML += `<p><strong>${key}:</strong> ${localStorage.getItem(key)}</p>`;
+                }
+            }
+            
+            // Try to get profile if user exists
+            if (user) {
+                output.innerHTML += `<h2>Profile Query:</h2>`;
+                const { data: profile, error: profileError } = await supabase
+                    .from('profiles')
+                    .select('*')
+                    .eq('id', user.id)
+                    .single();
+                
+                output.innerHTML += `<pre>${JSON.stringify(profile, null, 2)}</pre>`;
+                output.innerHTML += `<p>Error: ${profileError ? profileError.message : 'None'}</p>`;
+            }
+        }
+        
+        debugUser();
+    </script>
+</body>
+</html>

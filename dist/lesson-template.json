@@ -1,0 +1,37 @@
+{
+  "title": "Your Lesson Title",
+  "content": "# Your Lesson Title\n\nStart your lesson content here. You can use markdown formatting:\n\n## Key Points\n\n1. **First point** - Important information\n2. **Second point** - More details\n3. **Third point** - Additional insights\n\n### Subsection\n\nYou can create subsections with ###\n\n- Bullet points work too\n- Another bullet point\n- And another one\n\n## Summary\n\nWrap up your lesson with a summary of key takeaways.\n\n## Next Steps\n\nWhat should learners do next?",
+  "duration_minutes": 15,
+  "xp_reward": 50,
+  "quiz": {
+    "title": "Lesson Quiz",
+    "description": "Test your understanding of the lesson content",
+    "questions": [
+      {
+        "question": "What is the main topic of this lesson?",
+        "options": [
+          "Option A",
+          "Option B", 
+          "Option C",
+          "Option D"
+        ],
+        "correct_answer": 0,
+        "explanation": "This is the correct answer because..."
+      },
+      {
+        "question": "Which of the following is NOT mentioned in the lesson?",
+        "options": [
+          "First option",
+          "Second option",
+          "Third option",
+          "Fourth option"
+        ],
+        "correct_answer": 3,
+        "explanation": "This option was not discussed in the lesson content."
+      }
+    ],
+    "passing_score": 70,
+    "xp_reward": 25,
+    "time_limit_minutes": 10
+  }
+} 

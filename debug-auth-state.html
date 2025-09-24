@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debug Authentication State</title>
+    <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <h1>Debug Authentication State</h1>
+    <div id="output"></div>
+
+    <script>
+        const SUPABASE_URL = 'https://isxubfqqyfhycfdaceem.supabase.co';
+        const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImlzeHViZnFxeWZoeWNmZGFjZWVtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTIzMTA2NTcsImV4cCI6MjA2Nzg4NjY1N30.1lzPvSe2eLwAZw82eDNXcRzUAGDlkW5-5Db9_fxtB-g';
+        
+        const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+        
+        async function debugAuthState() {
+            const output = document.getElementById('output');
+            
+            // Check current user
+            const { data: { user }, error: userError } = await supabase.auth.getUser();
+            output.innerHTML += `<h2>Current User:</h2>`;
+            output.innerHTML += `<pre>${JSON.stringify(user, null, 2)}</pre>`;
+            output.innerHTML += `<p>Error: ${userError ? userError.message : 'None'}</p>`;
+            
+            // Check session
+            const { data: { session }, error: sessionError } = await supabase.auth.getSession();
+            output.innerHTML += `<h2>Current Session:</h2>`;
+            output.innerHTML += `<pre>${JSON.stringify(session, null, 2)}</pre>`;
+            output.innerHTML += `<p>Error: ${sessionError ? sessionError.message : 'None'}</p>`;
+            
+            // Check localStorage for auth tokens
+            output.innerHTML += `<h2>LocalStorage Auth Data:</h2>`;
+            for (let i = 0; i < localStorage.length; i++) {
+                const key = localStorage.key(i);
+                if (key.includes('supabase') || key.includes('auth')) {
+                    const value = localStorage.getItem(key);
+                    output.innerHTML += `<p><strong>${key}:</strong> ${value}</p>`;
+                }
+            }
+            
+            // Check sessionStorage
+            output.innerHTML += `<h2>SessionStorage Auth Data:</h2>`;
+            for (let i = 0; i < sessionStorage.length; i++) {
+                const key = sessionStorage.key(i);
+                if (key.includes('supabase') || key.includes('auth')) {
+                    const value = sessionStorage.getItem(key);
+                    output.innerHTML += `<p><strong>${key}:</strong> ${value}</p>`;
+                }
+            }
+            
+            // Try to sign in with a test account
+            output.innerHTML += `<h2>Test Sign In:</h2>`;
+            const { data: signInData, error: signInError } = await supabase.auth.signInWithPassword({
+                email: 'test@example.com',
+                password: 'password123'
+            });
+            output.innerHTML += `<pre>${JSON.stringify(signInData, null, 2)}</pre>`;
+            output.innerHTML += `<p>Error: ${signInError ? signInError.message : 'None'}</p>`;
+        }
+        
+        debugAuthState();
+    </script>
+</body>
+</html>

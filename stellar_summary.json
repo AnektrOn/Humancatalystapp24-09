@@ -1,0 +1,19 @@
+{
+  "totalPosts": 4,
+  "byDifficulty": {
+    "Insight": 2,
+    "Ignition": 1,
+    "Transformation": 1
+  },
+  "byConstellation": {
+    "Pause Buttons": 1,
+    "Smoke & Mirrors": 1,
+    "Mindful Moments": 1,
+    "Breath Portals": 1
+  },
+  "byFamily": {
+    "Thought Catchers": 2,
+    "Veil Piercers": 1,
+    "Safe Havens": 1
+  }
+}

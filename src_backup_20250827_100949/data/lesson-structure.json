@@ -1,0 +1,450 @@
+{
+  "lesson_structure": {
+    "title": "Understanding Personal Boundaries",
+    "metadata": {
+      "duration_minutes": 30,
+      "xp_reward": 80,
+      "difficulty": "intermediate",
+      "prerequisites": ["basic-communication", "self-awareness"],
+      "tags": ["boundaries", "relationships", "communication", "self-care"]
+    },
+    "sections": [
+      {
+        "id": "intro",
+        "title": "Introduction",
+        "type": "overview",
+        "content_blocks": [
+          {
+            "type": "heading",
+            "level": 1,
+            "text": "Understanding Personal Boundaries"
+          },
+          {
+            "type": "paragraph",
+            "text": "Personal boundaries are the limits and rules we set for ourselves within relationships. They define what we find acceptable and unacceptable in how others treat us."
+          },
+          {
+            "type": "learning_objectives",
+            "objectives": [
+              "Define what personal boundaries are",
+              "Identify different types of boundaries",
+              "Understand why boundaries matter",
+              "Learn how to set healthy boundaries"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "types",
+        "title": "Types of Boundaries",
+        "type": "content",
+        "content_blocks": [
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "What Are Personal Boundaries?"
+          },
+          {
+            "type": "list",
+            "style": "bullet",
+            "items": [
+              "**Physical boundaries** - Your personal space and touch preferences",
+              "**Emotional boundaries** - How you allow others to treat your feelings",
+              "**Mental boundaries** - Your thoughts, values, and opinions",
+              "**Time boundaries** - How you spend your time and energy",
+              "**Material boundaries** - Your possessions and financial resources"
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Types of Boundaries"
+          },
+          {
+            "type": "subsections": [
+              {
+                "id": "rigid",
+                "title": "Rigid Boundaries",
+                "content": {
+                  "type": "definition",
+                  "characteristics": [
+                    "Keeping others at a distance",
+                    "Avoiding close relationships",
+                    "Being overly protective",
+                    "Difficulty trusting others"
+                  ],
+                  "signs": [
+                    "Saying no to everything",
+                    "Avoiding emotional intimacy",
+                    "Being defensive",
+                    "Keeping secrets"
+                  ]
+                }
+              },
+              {
+                "id": "porous",
+                "title": "Porous Boundaries",
+                "content": {
+                  "type": "definition",
+                  "characteristics": [
+                    "Oversharing personal information",
+                    "Difficulty saying no",
+                    "Taking on others' problems",
+                    "Being easily influenced"
+                  ],
+                  "signs": [
+                    "Feeling responsible for others' emotions",
+                    "Difficulty making decisions",
+                    "Being easily manipulated",
+                    "Feeling drained by relationships"
+                  ]
+                }
+              },
+              {
+                "id": "healthy",
+                "title": "Healthy Boundaries",
+                "content": {
+                  "type": "definition",
+                  "characteristics": [
+                    "Clear communication of needs",
+                    "Respecting others' boundaries",
+                    "Taking responsibility for your own emotions",
+                    "Being flexible when appropriate"
+                  ],
+                  "signs": [
+                    "Saying no without guilt",
+                    "Respecting others' no",
+                    "Maintaining your identity in relationships",
+                    "Feeling energized by healthy connections"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "importance",
+        "title": "Why Boundaries Matter",
+        "type": "content",
+        "content_blocks": [
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Why Boundaries Matter"
+          },
+          {
+            "type": "subsections": [
+              {
+                "id": "mental_health",
+                "title": "For Your Mental Health",
+                "content": {
+                  "type": "benefits",
+                  "items": [
+                    "Reduces stress and anxiety",
+                    "Prevents emotional burnout",
+                    "Protects your self-esteem",
+                    "Maintains your sense of self"
+                  ]
+                }
+              },
+              {
+                "id": "relationships",
+                "title": "For Your Relationships",
+                "content": {
+                  "type": "benefits",
+                  "items": [
+                    "Creates mutual respect",
+                    "Prevents resentment",
+                    "Builds trust",
+                    "Encourages healthy communication"
+                  ]
+                }
+              },
+              {
+                "id": "growth",
+                "title": "For Your Personal Growth",
+                "content": {
+                  "type": "benefits",
+                  "items": [
+                    "Allows you to focus on your goals",
+                    "Protects your time and energy",
+                    "Helps you make better decisions",
+                    "Builds confidence and self-respect"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "how_to",
+        "title": "How to Set Healthy Boundaries",
+        "type": "practical",
+        "content_blocks": [
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "How to Set Healthy Boundaries"
+          },
+          {
+            "type": "steps": [
+              {
+                "step": 1,
+                "title": "Identify Your Needs",
+                "content": {
+                  "type": "guidance",
+                  "questions": [
+                    "What makes me feel uncomfortable?",
+                    "What do I need to feel safe and respected?",
+                    "What are my core values?",
+                    "What drains my energy?"
+                  ]
+                }
+              },
+              {
+                "step": 2,
+                "title": "Communicate Clearly",
+                "content": {
+                  "type": "examples",
+                  "phrases": [
+                    "\"I need some time to think about this\"",
+                    "\"I'm not comfortable with that\"",
+                    "\"I can't take on any more responsibilities right now\"",
+                    "\"I need to prioritize my own needs\""
+                  ]
+                }
+              },
+              {
+                "step": 3,
+                "title": "Be Consistent",
+                "content": {
+                  "type": "guidance",
+                  "actions": [
+                    "Don't make exceptions for people who pressure you",
+                    "Stick to your decisions",
+                    "Don't apologize for having boundaries",
+                    "Be firm but kind"
+                  ]
+                }
+              },
+              {
+                "step": 4,
+                "title": "Respect Others' Boundaries",
+                "content": {
+                  "type": "guidance",
+                  "actions": [
+                    "Accept when others say no",
+                    "Don't pressure people to change their minds",
+                    "Respect their time and space",
+                    "Ask before making assumptions"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "challenges",
+        "title": "Common Boundary Challenges",
+        "type": "content",
+        "content_blocks": [
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Common Boundary Challenges"
+          },
+          {
+            "type": "challenges": [
+              {
+                "id": "guilt",
+                "title": "Challenge 1: Guilt",
+                "description": "Feeling guilty for setting boundaries",
+                "solutions": [
+                  "Remember: You have the right to protect yourself",
+                  "Boundaries are healthy, not selfish",
+                  "Others' reactions are their responsibility",
+                  "Practice self-compassion"
+                ]
+              },
+              {
+                "id": "conflict",
+                "title": "Challenge 2: Fear of Conflict",
+                "description": "Worrying about upsetting others",
+                "solutions": [
+                  "Healthy relationships can handle boundaries",
+                  "Conflict is often necessary for growth",
+                  "Clear boundaries actually reduce conflict",
+                  "Focus on your needs, not others' reactions"
+                ]
+              },
+              {
+                "id": "people_pleasing",
+                "title": "Challenge 3: People-Pleasing",
+                "description": "Habit of putting others first",
+                "solutions": [
+                  "Start with small boundaries",
+                  "Practice saying no to small requests",
+                  "Remember: You can't pour from an empty cup",
+                  "Build self-worth independent of others' approval"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scripts",
+        "title": "Boundary-Setting Scripts",
+        "type": "practical",
+        "content_blocks": [
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Boundary-Setting Scripts"
+          },
+          {
+            "type": "script_categories": [
+              {
+                "category": "Work",
+                "scripts": [
+                  "\"I need to maintain work-life balance\"",
+                  "\"I can't take on additional projects right now\"",
+                  "\"I need advance notice for schedule changes\"",
+                  "\"I'm not available outside of work hours\""
+                ]
+              },
+              {
+                "category": "Family",
+                "scripts": [
+                  "\"I need time to process before discussing this\"",
+                  "\"I can't solve this problem for you\"",
+                  "\"I need to make my own decisions\"",
+                  "\"I'm not comfortable with that topic\""
+                ]
+              },
+              {
+                "category": "Friends",
+                "scripts": [
+                  "\"I need some space right now\"",
+                  "\"I can't lend money to friends\"",
+                  "\"I need to prioritize my own needs\"",
+                  "\"I'm not comfortable with that behavior\""
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maintenance",
+        "title": "Maintaining Your Boundaries",
+        "type": "content",
+        "content_blocks": [
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Maintaining Your Boundaries"
+          },
+          {
+            "type": "subsections": [
+              {
+                "id": "check_ins",
+                "title": "Regular Check-ins",
+                "content": {
+                  "type": "assessment",
+                  "questions": [
+                    "Are they still serving your needs?",
+                    "Do you need to adjust them?",
+                    "Are you enforcing them consistently?",
+                    "Are others respecting them?"
+                  ]
+                }
+              },
+              {
+                "id": "self_care",
+                "title": "Self-Care",
+                "content": {
+                  "type": "support",
+                  "actions": [
+                    "Practice self-compassion",
+                    "Build your self-esteem",
+                    "Develop healthy coping skills",
+                    "Surround yourself with supportive people"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conclusion",
+        "title": "Conclusion",
+        "type": "summary",
+        "content_blocks": [
+          {
+            "type": "heading",
+            "level": 2,
+            "text": "Remember"
+          },
+          {
+            "type": "paragraph",
+            "text": "Setting boundaries is a skill that takes practice. Start small, be patient with yourself, and remember that healthy boundaries are essential for your well-being and the health of your relationships."
+          },
+          {
+            "type": "key_takeaways",
+            "items": [
+              "**Boundaries protect your well-being** - They're essential, not selfish",
+              "**Clear communication is key** - Be direct and specific about your needs",
+              "**Consistency matters** - Stick to your boundaries even when it's difficult",
+              "**Respect goes both ways** - Honor others' boundaries as you want yours honored",
+              "**Practice makes progress** - Setting boundaries gets easier with time"
+            ]
+          }
+        ]
+      }
+    ],
+    "interactive_elements": [
+      {
+        "type": "reflection_prompt",
+        "section_id": "intro",
+        "prompt": "Think about a time when you felt your boundaries were crossed. How did it make you feel?"
+      },
+      {
+        "type": "self_assessment",
+        "section_id": "types",
+        "questions": [
+          "Which type of boundary do you most identify with?",
+          "What signs do you notice in your own behavior?"
+        ]
+      },
+      {
+        "type": "practice_exercise",
+        "section_id": "how_to",
+        "exercise": "Write down three boundary-setting phrases you can use this week"
+      }
+    ],
+    "resources": [
+      {
+        "type": "further_reading",
+        "title": "Books on Boundaries",
+        "items": [
+          "Boundaries by Henry Cloud and John Townsend",
+          "The Art of Setting Boundaries by Anne Katherine"
+        ]
+      },
+      {
+        "type": "tools",
+        "title": "Boundary-Setting Tools",
+        "items": [
+          "Boundary-setting worksheet",
+          "Communication templates",
+          "Self-assessment quiz"
+        ]
+      }
+    ]
+  }
+} 

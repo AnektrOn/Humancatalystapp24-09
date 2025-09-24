@@ -1,0 +1,379 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Light theme - WARM ACADEMIC ETHEREAL */
+    --background: 46 100% 90%; /* WARM IVORY #FFEFCD */
+    --foreground: 30 30% 25%; /* Dark text for readability */
+
+    --card: 46 100% 90%; /* WARM IVORY #FFEFCD */
+    --card-foreground: 30 30% 25%;
+
+    --popover: 46 100% 90%; /* WARM IVORY #FFEFCD */
+    --popover-foreground: 30 30% 25%;
+
+    --primary: 30 30% 30%; /* FERN #424530 */
+    --primary-foreground: 46 100% 90%; /* WARM IVORY */
+
+    --secondary: 25 25% 65%; /* NATURAL #A58E74 */
+    --secondary-foreground: 46 100% 90%; /* WARM IVORY */
+
+    --muted: 25 25% 65%; /* NATURAL #A58E74 */
+    --muted-foreground: 30 30% 25%;
+
+    --accent: 25 65% 55%; /* APRICOT #E09132 */
+    --accent-foreground: 46 100% 90%; /* WARM IVORY */
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 46 100% 90%; /* WARM IVORY */
+
+    --border: 25 25% 75%; /* Lighter NATURAL */
+    --input: 25 25% 75%; /* Lighter NATURAL */
+    --ring: 30 30% 30%; /* FERN */
+
+    --radius: 1.5rem;
+
+    /* Glassmorphism system for ethereal feel */
+    --glass-bg: 46 100% 95%; /* Very light WARM IVORY */
+    --glass-border: 25 25% 80%; /* Very light NATURAL */
+    --glass-shadow: 30 30% 20%; /* Dark FERN for depth */
+
+    /* Sidebar colors */
+    --sidebar-background: 46 100% 90%; /* WARM IVORY */
+    --sidebar-foreground: 30 30% 25%;
+    --sidebar-primary: 30 30% 30%; /* FERN */
+    --sidebar-primary-foreground: 46 100% 90%; /* WARM IVORY */
+    --sidebar-accent: 25 25% 65%; /* NATURAL */
+    --sidebar-accent-foreground: 46 100% 90%; /* WARM IVORY */
+    --sidebar-border: 25 25% 75%; /* Lighter NATURAL */
+    --sidebar-ring: 30 30% 30%; /* FERN */
+
+    /* Accent colors for different sections */
+    --apricot: 25 65% 55%; /* APRICOT #E09132 */
+    --apricot-foreground: 46 100% 90%; /* WARM IVORY */
+    --natural: 25 25% 65%; /* NATURAL #A58E74 */
+    --natural-foreground: 46 100% 90%; /* WARM IVORY */
+    --fern: 30 30% 30%; /* FERN #424530 */
+    --fern-foreground: 46 100% 90%; /* WARM IVORY */
+  }
+
+  .dark {
+    /* Dark theme - Deep crimson, gold, and black palette */
+    --background: 0 0% 6%; /* Near black #0F0F0F */
+    --foreground: 44 65% 65%; /* DCAB6B gold text */
+
+    --card: 0 0% 6%; /* Near black #0F0F0F */
+    --card-foreground: 44 65% 65%; /* DCAB6B gold text */
+
+    --popover: 0 0% 6%; /* Near black #0F0F0F */
+    --popover-foreground: 44 65% 65%; /* DCAB6B gold text */
+
+    --primary: 349 90% 25%; /* Deep crimson #6E0D25 */
+    --primary-foreground: 44 65% 65%; /* DCAB6B gold */
+
+    --secondary: 25 50% 30%; /* Dark brown #774E24 */
+    --secondary-foreground: 44 65% 65%; /* DCAB6B gold */
+
+    --muted: 25 50% 30%; /* Dark brown #774E24 */
+    --muted-foreground: 44 45% 45%; /* Dimmed gold for better hierarchy */
+
+    --accent: 44 65% 65%; /* DCAB6B gold accent */
+    --accent-foreground: 0 0% 6%; /* Near black */
+
+    --destructive: 0 84.2% 50%;
+    --destructive-foreground: 44 65% 65%; /* DCAB6B gold */
+
+    --border: 25 50% 35%; /* Lighter dark brown */
+    --input: 25 50% 35%; /* Lighter dark brown */
+    --ring: 349 90% 25%; /* Deep crimson */
+
+    /* Glassmorphism for dark mode */
+    --glass-bg: 0 0% 10%; /* Slightly lighter black */
+    --glass-border: 25 50% 25%; /* Dark brown border */
+    --glass-shadow: 349 90% 15%; /* Dark crimson shadow */
+
+    /* Sidebar colors */
+    --sidebar-background: 0 0% 6%; /* Near black */
+    --sidebar-foreground: 44 65% 65%; /* DCAB6B gold */
+    --sidebar-primary: 349 90% 25%; /* Deep crimson */
+    --sidebar-primary-foreground: 44 65% 65%; /* DCAB6B gold */
+    --sidebar-accent: 25 50% 30%; /* Dark brown */
+    --sidebar-accent-foreground: 44 65% 65%; /* DCAB6B gold */
+    --sidebar-border: 25 50% 35%; /* Lighter dark brown */
+    --sidebar-ring: 349 90% 25%; /* Deep crimson */
+
+    /* Dark mode accent colors */
+    --apricot: 44 65% 65%; /* DCAB6B gold replaces apricot */
+    --apricot-foreground: 0 0% 6%; /* Near black */
+    --natural: 25 50% 30%; /* Dark brown #774E24 */
+    --natural-foreground: 44 65% 65%; /* DCAB6B gold */
+    --fern: 349 90% 25%; /* Deep crimson #6E0D25 */
+    --fern-foreground: 44 65% 65%; /* DCAB6B gold */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Raleway', ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  }
+}
+
+@layer components {
+  .glass-card {
+    background: radial-gradient(circle at 50% 20%, hsla(var(--glass-bg) / 0.95), hsla(var(--glass-bg) / 0.85));
+    border-radius: 24px;
+    border: 1px solid hsla(var(--glass-border) / 0.3);
+    box-shadow:
+      inset 0 0 30px hsla(var(--glass-bg) / 0.1),
+      0 8px 32px hsla(var(--glass-shadow) / 0.12),
+      0 4px 16px hsla(var(--glass-shadow) / 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+
+  .glass-card-enhanced {
+    background: linear-gradient(135deg, hsla(var(--glass-bg) / 0.9), hsla(var(--glass-bg) / 0.7));
+    border-radius: 24px;
+    border: 1px solid hsla(var(--glass-border) / 0.2);
+    box-shadow:
+      inset 0 1px 0 hsla(var(--glass-bg) / 0.3),
+      0 20px 40px hsla(var(--glass-shadow) / 0.1),
+      0 8px 16px hsla(var(--glass-shadow) / 0.05);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+  }
+
+  .ethereal-glow {
+    box-shadow:
+      0 0 20px hsla(var(--accent) / 0.1),
+      0 0 40px hsla(var(--accent) / 0.05),
+      inset 0 1px 0 hsla(var(--glass-bg) / 0.2);
+  }
+
+  .nav-mobile {
+    @apply fixed bottom-0 left-0 right-0 z-50 glass-card border-t-2 p-2 mx-2 mb-2 rounded-3xl;
+  }
+
+  .progress-node {
+    @apply w-12 h-12 rounded-full border-3 transition-all duration-300 flex items-center justify-center;
+  }
+
+  .progress-node.completed {
+    @apply bg-primary/20 border-primary shadow-lg shadow-primary/30;
+  }
+
+  .progress-node.current {
+    @apply bg-primary/10 border-primary animate-pulse shadow-lg shadow-primary/50;
+  }
+
+  .progress-node.locked {
+    @apply bg-muted/20 border-muted/30;
+  }
+
+  .progress-path {
+    @apply absolute w-1 bg-gradient-to-b from-primary/50 to-muted/30 transform -translate-x-1/2;
+  }
+
+  .gradient-border {
+    background: linear-gradient(135deg, hsla(var(--primary) / 0.8), hsla(var(--accent) / 0.8));
+    border-radius: 24px;
+    padding: 2px;
+  }
+
+  .gradient-border > * {
+    background: hsla(var(--background) / 0.95);
+    border-radius: 22px;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+}
+
+/* Force radar chart labels to be white */
+.recharts-polar-angle-axis-tick text {
+  fill: white !important;
+  color: white !important;
+}
+
+.recharts-text {
+  fill: white !important;
+  color: white !important;
+}
+
+/* Enhanced habit calendar animations */
+@keyframes bounce-in {
+  0% {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes completion-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@keyframes slide-in-up {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-bounce-in {
+  animation: bounce-in 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.animate-completion-pulse {
+  animation: completion-pulse 1.5s ease-in-out infinite;
+}
+
+.animate-slide-in-up {
+  animation: slide-in-up 0.4s ease-out;
+}
+
+/* Custom scrollbar for habit calendar */
+.scrollbar-thin::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+.scrollbar-track-gray-100::-webkit-scrollbar-track {
+  background-color: #f3f4f6;
+  border-radius: 3px;
+}
+
+.scrollbar-thumb-gray-300::-webkit-scrollbar-thumb {
+  background-color: #d1d5db;
+  border-radius: 3px;
+}
+
+.scrollbar-thumb-gray-300::-webkit-scrollbar-thumb:hover {
+  background-color: #9ca3af;
+}
+
+/* Typography Scale - Warm Academic Hierarchy */
+.text-display {
+  @apply text-4xl font-bold tracking-tight leading-tight;
+}
+
+.text-headline {
+  @apply text-3xl font-bold tracking-tight leading-tight;
+}
+
+.text-title {
+  @apply text-2xl font-semibold tracking-tight leading-snug;
+}
+
+.text-subtitle {
+  @apply text-xl font-medium tracking-tight leading-relaxed;
+}
+
+.text-body-large {
+  @apply text-lg font-normal leading-relaxed;
+}
+
+.text-body {
+  @apply text-base font-normal leading-relaxed;
+}
+
+.text-body-small {
+  @apply text-sm font-normal leading-relaxed;
+}
+
+.text-caption {
+  @apply text-xs font-medium tracking-wide uppercase leading-tight;
+}
+
+/* Enhanced Glassmorphism Classes */
+.glass-card-enhanced {
+  background: hsl(var(--glass-bg) / 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid hsl(var(--glass-border));
+  box-shadow: 0 4px 6px -1px hsl(var(--glass-shadow) / 0.1);
+  border-radius: 1rem;
+}
+
+.glass-card-elevated {
+  background: hsl(var(--glass-bg) / 0.8);
+  backdrop-filter: blur(16px);
+  border: 1px solid hsl(var(--glass-border));
+  box-shadow: 0 25px 50px -12px hsl(var(--glass-shadow) / 0.25);
+  border-radius: 1rem;
+}
+
+.glass-card-subtle {
+  background: hsl(var(--glass-bg) / 0.4);
+  backdrop-filter: blur(4px);
+  border: 1px solid hsl(var(--glass-border) / 0.5);
+  box-shadow: 0 1px 3px 0 hsl(var(--glass-shadow) / 0.1);
+  border-radius: 0.75rem;
+}
+
+/* Button Enhancements */
+.btn-glass {
+  background: hsl(var(--glass-bg) / 0.6);
+  backdrop-filter: blur(4px);
+  border: 1px solid hsl(var(--glass-border));
+  color: hsl(var(--foreground));
+  transition: all 0.2s ease;
+  border-radius: 9999px;
+  padding: 0.5rem 1rem;
+}
+
+.btn-glass:hover {
+  background: hsl(var(--glass-bg));
+  box-shadow: 0 4px 6px -1px hsl(var(--glass-shadow) / 0.1);
+}
+
+.btn-primary-enhanced {
+  background: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  box-shadow: 0 10px 15px -3px hsl(var(--primary) / 0.3);
+  transition: all 0.2s ease;
+  border-radius: 9999px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+}
+
+.btn-primary-enhanced:hover {
+  background: hsl(var(--primary) / 0.9);
+  box-shadow: 0 25px 50px -12px hsl(var(--primary) / 0.4);
+}

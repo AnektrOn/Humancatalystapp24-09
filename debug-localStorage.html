@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debug LocalStorage</title>
+</head>
+<body>
+    <h1>Debug LocalStorage</h1>
+    <div id="output"></div>
+
+    <script>
+        function debugLocalStorage() {
+            const output = document.getElementById('output');
+            
+            output.innerHTML += `<h2>LocalStorage Contents:</h2>`;
+            for (let i = 0; i < localStorage.length; i++) {
+                const key = localStorage.key(i);
+                const value = localStorage.getItem(key);
+                output.innerHTML += `<p><strong>${key}:</strong> ${value}</p>`;
+            }
+            
+            output.innerHTML += `<h2>SessionStorage Contents:</h2>`;
+            for (let i = 0; i < sessionStorage.length; i++) {
+                const key = sessionStorage.key(i);
+                const value = sessionStorage.getItem(key);
+                output.innerHTML += `<p><strong>${key}:</strong> ${value}</p>`;
+            }
+            
+            output.innerHTML += `<h2>Clear All Storage:</h2>`;
+            output.innerHTML += `<button onclick="clearAllStorage()">Clear All Storage</button>`;
+        }
+        
+        function clearAllStorage() {
+            localStorage.clear();
+            sessionStorage.clear();
+            alert('All storage cleared! Please refresh the page.');
+        }
+        
+        debugLocalStorage();
+    </script>
+</body>
+</html>

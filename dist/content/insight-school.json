@@ -1,0 +1,163 @@
+{
+  "school": "Insight",
+  "description": "Develop emotional intelligence and master social dynamics",
+  "courses": [
+    {
+      "id": "ins-1",
+      "title": "Emotional Intelligence Mastery",
+      "description": "Learn to understand, manage, and leverage emotions for better relationships and success",
+      "chapters": [
+        {
+          "id": "ch-1",
+          "title": "Understanding Emotions",
+          "lessons": [
+            {
+              "title": "The Science of Emotions",
+              "content": "# The Science of Emotions\n\nEmotions are complex psychological and physiological states that influence our thoughts, behaviors, and decisions. Understanding how emotions work is the foundation of emotional intelligence.\n\n## What Are Emotions?\n\nEmotions are **adaptive responses** that help us:\n- Navigate social situations\n- Make quick decisions\n- Protect ourselves from threats\n- Connect with others\n- Learn from experiences\n\n## The Emotional Brain\n\n### The Limbic System\n\n**Amygdala**: Processes fear and threat detection\n**Hippocampus**: Stores emotional memories\n**Hypothalamus**: Regulates emotional responses\n**Prefrontal Cortex**: Controls emotional regulation\n\n## Primary Emotions\n\n### 1. Joy\n- **Purpose**: Reward and motivation\n- **Signals**: Success, connection, achievement\n- **Action**: Approach and engage\n\n### 2. Sadness\n- **Purpose**: Processing loss and change\n- **Signals**: Need for support, reflection\n- **Action**: Withdraw and heal\n\n### 3. Anger\n- **Purpose**: Protection and boundary setting\n- **Signals**: Threat, injustice, frustration\n- **Action**: Fight or defend\n\n### 4. Fear\n- **Purpose**: Survival and safety\n- **Signals**: Danger, uncertainty, threat\n- **Action**: Flight, freeze, or fight\n\n### 5. Surprise\n- **Purpose**: Alertness and adaptation\n- **Signals**: Unexpected change\n- **Action**: Assess and respond\n\n### 6. Disgust\n- **Purpose**: Protection from harm\n- **Signals**: Contamination, moral violation\n- **Action**: Avoid and reject\n\n## Emotional Intelligence Components\n\n### 1. Self-Awareness\n- Recognizing your emotions as they occur\n- Understanding your emotional triggers\n- Knowing your emotional patterns\n\n### 2. Self-Regulation\n- Managing your emotional responses\n- Controlling impulses\n- Adapting to changing circumstances\n\n### 3. Social Awareness\n- Reading others' emotions\n- Understanding social dynamics\n- Empathizing with others\n\n### 4. Relationship Management\n- Building and maintaining relationships\n- Influencing others positively\n- Resolving conflicts effectively\n\n## The Emotional Cycle\n\n**Trigger** → **Thought** → **Emotion** → **Physical Response** → **Behavior** → **Consequence**\n\nUnderstanding this cycle helps you intervene at any point to change the outcome.\n\n## Emotional Contagion\n\nEmotions are **contagious**. We unconsciously mimic others' facial expressions, body language, and emotional states. This is why:\n- Happy people make others happy\n- Angry people create tension\n- Calm people bring peace\n\n## Next Steps\n\nIn the next lesson, we'll explore how to develop self-awareness and recognize your emotional patterns.",
+              "duration_minutes": 18,
+              "xp_reward": 55,
+              "quiz": {
+                "title": "The Science of Emotions",
+                "description": "Test your understanding of emotional science and intelligence",
+                "questions": [
+                  {
+                    "question": "Which part of the brain is primarily responsible for processing fear?",
+                    "options": [
+                      "Hippocampus",
+                      "Amygdala",
+                      "Hypothalamus",
+                      "Prefrontal Cortex"
+                    ],
+                    "correct_answer": 1,
+                    "explanation": "The amygdala is the brain's fear center, responsible for detecting and processing threats."
+                  },
+                  {
+                    "question": "What is emotional contagion?",
+                    "options": [
+                      "Catching a cold from someone",
+                      "Unconsciously mimicking others' emotions",
+                      "Intentionally spreading emotions",
+                      "Controlling others' feelings"
+                    ],
+                    "correct_answer": 1,
+                    "explanation": "Emotional contagion is the unconscious tendency to mimic and synchronize with others' emotional expressions and states."
+                  },
+                  {
+                    "question": "Which component of emotional intelligence involves managing your emotional responses?",
+                    "options": [
+                      "Self-Awareness",
+                      "Self-Regulation",
+                      "Social Awareness",
+                      "Relationship Management"
+                    ],
+                    "correct_answer": 1,
+                    "explanation": "Self-regulation involves managing and controlling your emotional responses and impulses."
+                  }
+                ],
+                "passing_score": 70,
+                "xp_reward": 25,
+                "time_limit_minutes": 10
+              }
+            },
+            {
+              "title": "Developing Self-Awareness",
+              "content": "# Developing Self-Awareness\n\nSelf-awareness is the foundation of emotional intelligence. It's the ability to recognize and understand your emotions, thoughts, and behaviors as they happen.\n\n## What is Self-Awareness?\n\nSelf-awareness involves:\n- **Recognizing emotions** as they arise\n- **Understanding triggers** that cause emotional responses\n- **Knowing your patterns** of thinking and behaving\n- **Identifying your strengths** and areas for growth\n- **Understanding your values** and motivations\n\n## The Self-Awareness Journey\n\n### Level 1: Unconscious Incompetence\n**You don't know what you don't know**\n- Acting on autopilot\n- Reacting without thinking\n- Unaware of emotional patterns\n\n### Level 2: Conscious Incompetence\n**You know what you don't know**\n- Recognizing gaps in understanding\n- Becoming aware of emotional reactions\n- Noticing patterns you want to change\n\n### Level 3: Conscious Competence\n**You know what you know**\n- Actively managing emotions\n- Making intentional choices\n- Practicing new behaviors\n\n### Level 4: Unconscious Competence\n**You don't know what you know**\n- Natural emotional intelligence\n- Automatic positive responses\n- Mastery of emotional skills\n\n## Self-Awareness Techniques\n\n### 1. Emotional Journaling\n\n**Track your emotions daily**:\n- What triggered the emotion?\n- How did you feel physically?\n- What thoughts went through your mind?\n- How did you respond?\n- What was the outcome?\n\n### 2. Body Scanning\n\n**Check in with your body regularly**:\n- Notice physical sensations\n- Identify where emotions manifest\n- Connect body signals to emotions\n- Practice mindfulness\n\n### 3. Thought Observation\n\n**Watch your thoughts without judgment**:\n- Notice automatic thoughts\n- Identify cognitive distortions\n- Question your assumptions\n- Practice cognitive reframing\n\n### 4. Feedback Seeking\n\n**Ask others for honest feedback**:\n- How do I come across?\n- What are my blind spots?\n- How do I affect others?\n- What could I improve?\n\n## Common Self-Awareness Barriers\n\n### 1. Denial\n- Refusing to acknowledge emotions\n- Avoiding uncomfortable feelings\n- Rationalizing negative behaviors\n\n### 2. Defensiveness\n- Taking feedback personally\n- Blaming others for problems\n- Resisting change\n\n### 3. Distraction\n- Staying busy to avoid reflection\n- Using substances to numb feelings\n- Escaping through entertainment\n\n### 4. Perfectionism\n- Setting unrealistic standards\n- Being overly critical of yourself\n- Avoiding vulnerability\n\n## Self-Awareness Exercises\n\n### The Pause Practice\n\n**Before reacting, pause and ask**:\n1. What am I feeling right now?\n2. What triggered this emotion?\n3. What do I really want?\n4. What's the best way to get it?\n\n### The Mirror Exercise\n\n**Look at yourself honestly**:\n- What are my greatest strengths?\n- What are my biggest challenges?\n- What patterns do I repeat?\n- What am I avoiding?\n\n### The Values Clarification\n\n**Identify your core values**:\n- What matters most to me?\n- What would I fight for?\n- What makes me feel fulfilled?\n- What do I want to be remembered for?\n\n## Building Self-Awareness Habits\n\n### Daily Practices\n- **Morning reflection** - Set intentions for the day\n- **Emotional check-ins** - Pause throughout the day\n- **Evening review** - Reflect on experiences\n- **Weekly assessment** - Review patterns and progress\n\n### Mindfulness Techniques\n- **Breathing exercises** - Center yourself\n- **Body scanning** - Connect with physical sensations\n- **Thought observation** - Watch your mind\n- **Present moment awareness** - Stay grounded\n\n## The Benefits of Self-Awareness\n\n### Personal Benefits\n- Better decision-making\n- Improved relationships\n- Increased confidence\n- Greater happiness\n- Reduced stress\n\n### Professional Benefits\n- Better leadership\n- Improved communication\n- Enhanced problem-solving\n- Greater influence\n- Career advancement\n\n## Next Steps\n\nIn the next lesson, we'll learn how to regulate your emotions and develop emotional control.",
+              "duration_minutes": 22,
+              "xp_reward": 65,
+              "quiz": {
+                "title": "Developing Self-Awareness",
+                "description": "Test your understanding of self-awareness development",
+                "questions": [
+                  {
+                    "question": "What is the first level of self-awareness development?",
+                    "options": [
+                      "Conscious Competence",
+                      "Unconscious Incompetence",
+                      "Conscious Incompetence",
+                      "Unconscious Competence"
+                    ],
+                    "correct_answer": 1,
+                    "explanation": "Unconscious Incompetence is the first level where you don't know what you don't know about yourself."
+                  },
+                  {
+                    "question": "Which technique involves tracking your emotions daily?",
+                    "options": [
+                      "Body Scanning",
+                      "Emotional Journaling",
+                      "Thought Observation",
+                      "Feedback Seeking"
+                    ],
+                    "correct_answer": 1,
+                    "explanation": "Emotional journaling involves daily tracking of emotions, triggers, and responses."
+                  },
+                  {
+                    "question": "What is a common barrier to self-awareness?",
+                    "options": [
+                      "Seeking feedback",
+                      "Denial of emotions",
+                      "Mindfulness practice",
+                      "Self-reflection"
+                    ],
+                    "correct_answer": 1,
+                    "explanation": "Denial is a common barrier where people refuse to acknowledge their emotions or behaviors."
+                  }
+                ],
+                "passing_score": 70,
+                "xp_reward": 30,
+                "time_limit_minutes": 10
+              }
+            },
+            {
+              "title": "Emotional Regulation",
+              "content": "# Emotional Regulation\n\nEmotional regulation is the ability to manage and control your emotional responses. It's not about suppressing emotions, but about responding to them in healthy, constructive ways.\n\n## What is Emotional Regulation?\n\nEmotional regulation involves:\n- **Recognizing emotions** as they arise\n- **Understanding their intensity** and duration\n- **Choosing appropriate responses** to emotions\n- **Managing emotional expression** in social contexts\n- **Recovering from emotional experiences** effectively\n\n## The Regulation Process\n\n### 1. Recognition\n**Identify the emotion you're experiencing**\n- Name the emotion specifically\n- Notice its intensity\n- Acknowledge its presence\n\n### 2. Understanding\n**Explore what's causing the emotion**\n- Identify the trigger\n- Examine your thoughts\n- Consider the context\n\n### 3. Acceptance\n**Allow the emotion to exist without judgment**\n- Don't fight the feeling\n- Accept it as temporary\n- Be compassionate with yourself\n\n### 4. Choice\n**Decide how to respond**\n- Consider your options\n- Choose the best response\n- Act intentionally\n\n### 5. Action\n**Implement your chosen response**\n- Follow through consistently\n- Monitor the outcome\n- Learn from the experience\n\n## Regulation Strategies\n\n### Immediate Strategies (In the Moment)\n\n#### 1. Deep Breathing\n- **4-7-8 Technique**: Inhale for 4, hold for 7, exhale for 8\n- **Box Breathing**: Equal inhale, hold, exhale, hold\n- **Diaphragmatic Breathing**: Breathe from your belly\n\n#### 2. Grounding Techniques\n- **5-4-3-2-1**: Name 5 things you see, 4 you feel, 3 you hear, 2 you smell, 1 you taste\n- **Body Scanning**: Notice sensations from head to toe\n- **Present Moment**: Focus on what's happening right now\n\n#### 3. Cognitive Reframing\n- **Challenge thoughts**: Question negative assumptions\n- **Perspective taking**: See the situation from different angles\n- **Gratitude practice**: Focus on what's going well\n\n### Long-term Strategies (Building Resilience)\n\n#### 1. Lifestyle Factors\n- **Regular exercise**: Reduces stress hormones\n- **Adequate sleep**: Improves emotional stability\n- **Healthy nutrition**: Supports brain function\n- **Social connection**: Provides emotional support\n\n#### 2. Mindfulness Practices\n- **Meditation**: Builds awareness and control\n- **Yoga**: Connects mind and body\n- **Walking**: Provides movement and reflection\n- **Journaling**: Processes emotions through writing\n\n#### 3. Professional Support\n- **Therapy**: Addresses underlying issues\n- **Coaching**: Develops specific skills\n- **Support groups**: Provides community\n- **Self-help resources**: Offers tools and techniques\n\n## Common Regulation Challenges\n\n### 1. Emotional Flooding\n**When emotions become overwhelming**:\n- Take a time-out\n- Use grounding techniques\n- Practice self-soothing\n- Seek support if needed\n\n### 2. Emotional Suppression\n**When you try to ignore emotions**:\n- Acknowledge the emotion\n- Express it healthily\n- Process it fully\n- Learn from it\n\n### 3. Emotional Reactivity\n**When you react impulsively**:\n- Pause before responding\n- Consider consequences\n- Choose your response\n- Practice patience\n\n## Regulation in Different Contexts\n\n### At Work\n- **Professional boundaries**: Keep emotions appropriate\n- **Stress management**: Handle pressure effectively\n- **Conflict resolution**: Address issues constructively\n- **Leadership**: Model emotional intelligence\n\n### In Relationships\n- **Communication**: Express emotions clearly\n- **Empathy**: Understand others' feelings\n- **Conflict**: Handle disagreements respectfully\n- **Support**: Be there for others\n\n### In Public\n- **Social situations**: Manage social anxiety\n- **Performance**: Handle pressure and nerves\n- **Conflict**: Stay calm in disagreements\n- **Crisis**: Respond effectively to emergencies\n\n## Building Emotional Resilience\n\n### 1. Develop Coping Skills\n- **Problem-solving**: Address challenges directly\n- **Emotional expression**: Express feelings healthily\n- **Social support**: Build strong relationships\n- **Self-care**: Prioritize your well-being\n\n### 2. Practice Self-Compassion\n- **Be kind to yourself**: Treat yourself like a friend\n- **Accept imperfection**: Allow for mistakes\n- **Practice forgiveness**: Let go of self-criticism\n- **Celebrate progress**: Acknowledge growth\n\n### 3. Build Emotional Vocabulary\n- **Expand your emotional language**: Learn more emotion words\n- **Identify nuances**: Distinguish between similar emotions\n- **Express precisely**: Communicate feelings accurately\n- **Understand others**: Recognize emotions in others\n\n## Next Steps\n\nIn the next lesson, we'll explore social awareness and understanding others' emotions.",
+              "duration_minutes": 25,
+              "xp_reward": 70,
+              "quiz": {
+                "title": "Emotional Regulation",
+                "description": "Test your knowledge of emotional regulation techniques",
+                "questions": [
+                  {
+                    "question": "What is the 4-7-8 breathing technique?",
+                    "options": [
+                      "Inhale for 4, hold for 7, exhale for 8",
+                      "Inhale for 8, hold for 4, exhale for 7",
+                      "Inhale for 7, hold for 8, exhale for 4",
+                      "Inhale for 4, hold for 8, exhale for 7"
+                    ],
+                    "correct_answer": 0,
+                    "explanation": "The 4-7-8 technique involves inhaling for 4 counts, holding for 7, and exhaling for 8 counts."
+                  },
+                  {
+                    "question": "What is emotional flooding?",
+                    "options": [
+                      "Crying during rain",
+                      "When emotions become overwhelming",
+                      "Expressing emotions publicly",
+                      "Suppressing emotions completely"
+                    ],
+                    "correct_answer": 1,
+                    "explanation": "Emotional flooding occurs when emotions become so intense that they overwhelm your ability to think clearly."
+                  },
+                  {
+                    "question": "What is the first step in the emotional regulation process?",
+                    "options": [
+                      "Understanding",
+                      "Recognition",
+                      "Acceptance",
+                      "Action"
+                    ],
+                    "correct_answer": 1,
+                    "explanation": "Recognition is the first step - identifying the emotion you're experiencing."
+                  }
+                ],
+                "passing_score": 70,
+                "xp_reward": 35,
+                "time_limit_minutes": 10
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+} 

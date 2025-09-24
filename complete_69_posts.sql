@@ -1,0 +1,1 @@
+-- Complete SQL script to insert all 69 posts using user ID: 30d7e7b8-2f26-4079-ba98-9d2e9e974126

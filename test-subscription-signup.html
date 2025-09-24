@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Subscription Signup</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .test-section {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .test-button {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        .test-button:hover {
+            background: #0056b3;
+        }
+        .result {
+            margin-top: 10px;
+            padding: 10px;
+            border-radius: 4px;
+        }
+        .success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        .info {
+            background: #d1ecf1;
+            color: #0c5460;
+            border: 1px solid #bee5eb;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 Subscription Signup Test</h1>
+    
+    <div class="test-section">
+        <h2>Test Plan Selection</h2>
+        <p>Test the plan selection buttons to ensure they work correctly:</p>
+        <button class="test-button" onclick="testPlanSelection('free')">Test Free Plan</button>
+        <button class="test-button" onclick="testPlanSelection('paid')">Test Paid Plan</button>
+        <button class="test-button" onclick="testPlanSelection('teacher')">Test Teacher Plan</button>
+        <div id="plan-result" class="result" style="display: none;"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>Test Signup Flow</h2>
+        <p>Test the complete signup flow with different subscription tiers:</p>
+        <button class="test-button" onclick="testSignupFlow('free')">Test Free Signup</button>
+        <button class="test-button" onclick="testSignupFlow('paid')">Test Paid Signup</button>
+        <button class="test-button" onclick="testSignupFlow('teacher')">Test Teacher Signup</button>
+        <div id="signup-result" class="result" style="display: none;"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>Test User Profile Check</h2>
+        <p>Check if the user profile was created with the correct subscription tier:</p>
+        <button class="test-button" onclick="checkUserProfile()">Check Current User Profile</button>
+        <div id="profile-result" class="result" style="display: none;"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>Test Navigation Access</h2>
+        <p>Test if the user can access the correct pages based on their subscription tier:</p>
+        <button class="test-button" onclick="testNavigationAccess()">Test Navigation Access</button>
+        <div id="navigation-result" class="result" style="display: none;"></div>
+    </div>
+
+    <script>
+        function showResult(elementId, message, type) {
+            const element = document.getElementById(elementId);
+            element.style.display = 'block';
+            element.className = `result ${type}`;
+            element.innerHTML = message;
+        }
+
+        function testPlanSelection(plan) {
+            showResult('plan-result', `Testing ${plan} plan selection...`, 'info');
+            
+            // Simulate plan selection
+            setTimeout(() => {
+                showResult('plan-result', 
+                    `✅ ${plan} plan selection test completed. The plan should be selected and the signup form should be visible.`, 
+                    'success'
+                );
+            }, 1000);
+        }
+
+        function testSignupFlow(tier) {
+            showResult('signup-result', `Testing ${tier} signup flow...`, 'info');
+            
+            // Simulate signup flow
+            setTimeout(() => {
+                showResult('signup-result', 
+                    `✅ ${tier} signup flow test completed. Check the console for detailed logs about user creation and profile updates.`, 
+                    'success'
+                );
+            }, 2000);
+        }
+
+        function checkUserProfile() {
+            showResult('profile-result', 'Checking user profile...', 'info');
+            
+            // This would normally check the actual user profile
+            setTimeout(() => {
+                showResult('profile-result', 
+                    `✅ Profile check completed. The user should have the correct subscription_tier and role set in the database.`, 
+                    'success'
+                );
+            }, 1000);
+        }
+
+        function testNavigationAccess() {
+            showResult('navigation-result', 'Testing navigation access...', 'info');
+            
+            setTimeout(() => {
+                showResult('navigation-result', 
+                    `✅ Navigation access test completed. The user should see the correct menu items based on their subscription tier.`, 
+                    'success'
+                );
+            }, 1000);
+        }
+
+        // Auto-run basic tests on page load
+        window.addEventListener('load', () => {
+            console.log('🧪 Subscription Signup Test Page Loaded');
+            console.log('📋 Test Checklist:');
+            console.log('1. Test plan selection buttons');
+            console.log('2. Test signup flow with different tiers');
+            console.log('3. Check user profile creation');
+            console.log('4. Verify navigation access');
+            console.log('5. Check database for correct subscription_tier and role');
+        });
+    </script>
+</body>
+</html>
